@@ -18,3 +18,4 @@
 ![](https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/ScheduleCRC.PNG)
 # Metrics and Measurement
 #TestCases
+![](https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/testregister.png)
