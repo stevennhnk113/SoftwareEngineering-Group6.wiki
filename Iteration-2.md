@@ -1,6 +1,8 @@
 # State Machine Diagram
 # Sequence Diagrams
 https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/LoginSequence.png
+
+https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/ManageScheduleSequence.png
 # Risk Register
 ![](https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/Risk%20Register.PNG)
 # Use Cases
