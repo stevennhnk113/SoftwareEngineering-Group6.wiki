@@ -17,3 +17,4 @@
 ![](https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/UserCRC.PNG)
 ![](https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/ScheduleCRC.PNG)
 # Metrics and Measurement
+#TestCases
