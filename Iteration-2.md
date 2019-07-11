@@ -1,4 +1,7 @@
 # State Machine Diagram
+Since our Entities are very simple, they do not contain state. Therefore, we create a state diagram on our system instead
+![](https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/Webapp%20View%20State.png)
+
 # Sequence Diagrams
 ![](https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/LoginSequence.png)
 
