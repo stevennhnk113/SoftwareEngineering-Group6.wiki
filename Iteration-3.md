@@ -25,6 +25,9 @@ Komal:
 
 # CRC Cards
 ![](https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/UserCRC.png)
+![](https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/ScheduleCRC.png)
+![](https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/UserControllerCRC.png)
+![](https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/ScConTCRC.png)
 # Project Frequency
 * [Issues](https://github.com/stevennhnk113/SoftwareEngineering-Group6/issues)
 * [Commits](https://github.com/stevennhnk113/SoftwareEngineering-Group6/commits/komal)
