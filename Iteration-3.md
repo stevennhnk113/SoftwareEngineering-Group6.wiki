@@ -24,7 +24,7 @@ Komal:
 * An employee should be able to request vacation and a manager should be able to accept or reject that vacation request
 
 # CRC Cards
-
+![](https://github.com/stevennhnk113/SoftwareEngineering-Group6/blob/master/Img/UserCRC.png)
 # Project Frequency
 * [Issues](https://github.com/stevennhnk113/SoftwareEngineering-Group6/issues)
 * [Commits](https://github.com/stevennhnk113/SoftwareEngineering-Group6/commits/komal)
