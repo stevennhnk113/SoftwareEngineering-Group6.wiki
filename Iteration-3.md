@@ -7,6 +7,7 @@ Comparing to 8 issues for the last iteration which comes to 4 issues per week
 In this iteration, we actually are able to track 2 bugs. It is hard to actually track bug in this small team, small project environment. Because when we saw a bug, we ended up fixing it right the way.
 
 * Individual performance: Number of new thing learn per iteration
+
 Steven: 
  - Better team communication
  - Whitebox testing using Selenium
